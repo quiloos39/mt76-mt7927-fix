@@ -113,5 +113,3 @@ echo "mt7925e" | sudo tee /etc/modules-load.d/mt7925e.conf
 ## Notes
 
 - Tested on Ubuntu with kernel 6.19.3 (mainline) and Secure Boot enabled
-- ZFS root requires building OpenZFS 2.3.6+ for kernel 6.19 support
-- NVIDIA drivers may need gcc-15 for kernel 6.19.3 headers
